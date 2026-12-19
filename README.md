@@ -11,6 +11,9 @@ I'm a Computer Science student at RMIT, and I enjoy building cool things with te
 
 ### Tech I use 🛠️
 **Languages:** Python, TypeScript, C++, Swift, Rust, Go, Java
+
 **Web and backend:** React, Next.js, FastAPI
+
 **Cloud and tools:** AWS, Linux, Git
+
 **AI:** Anthropic API, PyTorch, pandas, scikit-learn
