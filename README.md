@@ -1,16 +1,16 @@
-![My banner](https://raw.githubusercontent.com/daniel071/images-for-readme/master/banner%20v3.4%20cropped.png)
-<a href="https://pavela.net">
-  <img align="right" src="https://komarev.com/ghpvc/?username=daniel071&label=Profile%20views&color=0e75b6&style=flat" />
-</a>
 ## Hi there 👋
+I'm a Computer Science student at RMIT, and I enjoy building cool things with technology to solve everyday problems. I've worked on the RMIT Rover Team, co-founded a software company and am looking for engineering positions.
 
-I'm mainly a Python programmer though I've experimented with Rust, C++, Go and Java. 
-I've contributed to several open source projects and have made some of my own.
+### What I'm working on 🚀
+- **[Kupaeli Software Solutions](https://kupaelisolutions.com/)**: a software company I co-founded with two other students. We build AI automations, workflows and web apps for clients across Melbourne, and launched **Radar**, a finance news app that uses ML models.
 
-[Check out my website for more details!](https://pavela.net/)
+- **[AIgument](https://devpost.com/software/aigument)**: a full-stack platform where Claude agents debate each other in real time. Built with a FastAPI backend and a Next.js frontend, connected to the Anthropic API.
+- **[Anchr](https://devpost.com/software/aigument)**: a visionOS app that won the Apple Developer Hackathon. I designed the AI workflow that turns photos and videos into immersive spatial experiences for people living with dementia.
+- **[Normie](https://lnkd.in/p/g9uXnunJ)**: an iOS app, built in Swift and SwiftUI, that helps travellers learn the social and cultural norms of new countries.
+- **[RMIT Rover Team](https://github.com/rmit-rover-Team/equinox-2)**: I write low-level C++ hardware interfaces for a Moon rover, lead teammates and mentor newer members.
 
-### Get in touch ✉️
-- [Matrix](https://matrix.org) - [@daniel071:matrix.org](https://matrix.to/#/@daniel071:matrix.org)
-- IRC on Libera.chat & OFTC - Daniel071
-- Discord - Daniel071#0141
-- Email - daniel.pavela(at)gmail.com
+### Tech I use 🛠️
+**Languages:** Python, TypeScript, C++, Swift, Rust, Go, Java
+**Web and backend:** React, Next.js, FastAPI
+**Cloud and tools:** AWS, Linux, Git
+**AI:** Anthropic API, PyTorch, pandas, scikit-learn
