@@ -7,7 +7,7 @@ I'm a Computer Science student at RMIT, and I enjoy building cool things with te
 - **[AIgument](https://devpost.com/software/aigument)**: a full-stack platform where Claude agents debate each other in real time. Built with a FastAPI backend and a Next.js frontend, connected to the Anthropic API.
 - **[Anchr](https://devpost.com/software/aigument)**: a visionOS app that won the Apple Developer Hackathon. I designed the AI workflow that turns photos and videos into immersive spatial experiences for people living with dementia.
 - **[Normie](https://lnkd.in/p/g9uXnunJ)**: an iOS app, built in Swift and SwiftUI, that helps travellers learn the social and cultural norms of new countries.
-- **[RMIT Rover Team](https://github.com/rmit-rover-Team/equinox-2)**: I write low-level C++ hardware interfaces for a Moon rover, lead teammates and mentor newer members.
+- **[RMIT Rover Team](https://github.com/RMIT-Rover-Team/rmit-mini-rover)**: I wrote a low-level C++ hardware interface for a Moon rover, while leading teammates and newer members.
 
 ### Tech I use 🛠️
 **Languages:** Python, TypeScript, C++, Swift, Rust, Go, Java
