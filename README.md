@@ -1,6 +1,8 @@
 ## Hi there 👋
 I'm a Computer Science student at RMIT, and I enjoy building cool things with technology to solve everyday problems. I've worked on the RMIT Rover Team, co-founded a software company and am looking for engineering positions.
 
+Check out my personal website at [danielpavela.pages.dev](https://danielpavela.pages.dev)
+
 ### What I'm working on 🚀
 - **[Kupaeli Software Solutions](https://kupaelisolutions.com/)**: a software company I co-founded with two other students. We build AI automations, workflows and web apps for clients across Melbourne, and launched **Radar**, a finance news app that uses ML models.
 
@@ -17,6 +19,3 @@ I'm a Computer Science student at RMIT, and I enjoy building cool things with te
 **Cloud and tools:** AWS, Linux, Git
 
 **AI:** Anthropic API, PyTorch, pandas, scikit-learn
-
-### Learn more
-Check out my personal website at [danielpavela.pages.dev](danielpavela.pages.dev)
