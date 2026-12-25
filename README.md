@@ -17,3 +17,6 @@ I'm a Computer Science student at RMIT, and I enjoy building cool things with te
 **Cloud and tools:** AWS, Linux, Git
 
 **AI:** Anthropic API, PyTorch, pandas, scikit-learn
+
+### Learn more
+Check out my personal website at [danielpavela.pages.dev](danielpavela.pages.dev)
